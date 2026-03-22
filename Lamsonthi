@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>LT Smart System</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Sarabun', sans-serif;
+    }
+    iframe {
+      width: 100%;
+      height: 100vh;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+
+<iframe src="https://script.google.com/macros/s/AKfycbzf0pLZugvChMssU9-q4dy4JmDHJaZuOQqkbFTA0TqFOP3FlZJ3W-FdJIWIsqJFGws/exec"></iframe>
+
+</body>
+</html>
